@@ -1,6 +1,6 @@
-# Solutto Media Player for Moodle
+# Media Progress for Moodle
 
-Solutto Media Player is the Media Progress activity, component `mod_slmediaprogress`. The 1.3.0 distribution includes installation and administration manuals in English and Spanish. Installation and upgrade were verified on Moodle 4.5.15 and 5.3.0 with MariaDB.
+Media Progress is a Moodle activity from Solutto Consulting LLC, component `mod_slmediaprogress`. The 1.3.0 distribution includes installation and administration manuals in English and Spanish. Installation and upgrade were verified on Moodle 4.5.15 and 5.3.0 with MariaDB.
 
 ## Report an issue
 
